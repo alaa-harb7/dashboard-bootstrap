@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar bg-white position-relative shadow p-4">
+            <h3 class="mb-5 mt-0 position-relative text-center fw-bold fs-5">EbnHarb</h3>
+            <ul class="list-style-none p-0">
+                <li>
+                    <a href="index.html" class=" d-flex text-black align-items-center text-decoration-none rounded ">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span class="d-none d-md-block d-sm-none ">Dashboard</span>
+                    </a>
+                </li>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="settings.html"
+              >
+                <i class="fa-solid fa-gear fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Settings</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="profile.html"
+              >
+                <i class="fa-regular fa-user fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Profile</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="projects.html"
+              >
+                <i class="fa-solid fa-diagram-project fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Projects</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="active d-flex text-black align-items-center  text-decoration-none rounded"
+                href="courses.html"
+              >
+                <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Courses</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="d-flex text-black align-items-center text-decoration-none rounded"
+                href="friends.html"
+              >
+                <i class="fa-regular fa-circle-user fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Friends</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="d-flex text-black align-items-center text-decoration-none rounded"
+                href="files.html"
+              >
+                <i class="fa-regular fa-file fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Files</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="d-flex text-black align-items-center text-decoration-none rounded"
+                href="plans.html"
+              >
+                <i class="fa-regular fa-credit-card fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Plans</span>
+              </a>
+            </li>
+            </ul>
+        </div>
+        <div class="content overflow-hidden w-100">
+            <!-- Start Head -->
+             <div class="head bg-white p-3 d-flex align-items-center justify-content-between">
+                <div class="search position-relative">
+                    <input class="p-2 rounded-3" type="search" placeholder="Type A Keyword" />
+                </div>
+                <div class="icons d-flex align-items-center justify-content-end cursor-pointer">
+                    <span class="notification position-relative c-pointer">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+                            <span class="visually-hidden">New alerts</span>
+                        </span>
+                    </span>
+                    <img src="images/avatar.png" class="cursor-pointer" alt="">
+                </div>
+             </div>
+            <!-- End Head -->
+            <h1 class="position-relative">Courses</h1>
+            <div class="courses-page d-grid gap-20 m-2 m-sm-3">
+              <div class="card position-relative">
+                    <img src="images/team-01.png" class="position-absolute  course-ava" alt="">
+                    <img src="images/course-01.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Mastering Web Design</h5>
+                      <p class="card-text fs-14 c-grey position-relative pb-2">Master The Art Of Web Designing And Mocking, Prototyping And Creating Web Design Architecture</p>
+                      <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                      <div class="d-flex justify-content-between mt-2 c-grey">
+                        <span class="c-grey fs-13">
+                            <i class="fa-regular fa-user"></i>
+                            950
+                        </span>
+                        <span class="c-grey fs-13"> 
+                            <i class="fa-solid fa-dollar-sign"></i>
+                            160
+                        </span>
+                      </div>
+                    </div>
+              </div>
+              <div class="card position-relative">
+                  <img src="images/team-02.png" class="position-absolute  course-ava" alt="">
+                  <img src="images/course-02.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Data Structure And Algorithms</h5>
+                    <p class="card-text fs-14 c-grey position-relative pb-2">Master The Art Of Data Strcuture And Famous Algorithms Like Sorting, Dividing And Conquering</p>
+                    <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                    <div class="d-flex justify-content-between mt-2 c-grey">
+                      <span class="c-grey fs-13">
+                          <i class="fa-regular fa-user"></i>
+                          1500
+                      </span>
+                      <span class="c-grey fs-13"> 
+                          <i class="fa-solid fa-dollar-sign"></i>
+                          188
+                      </span>
+                    </div>
+                  </div>
+              </div>
+              <div class="card position-relative">
+                <img src="images/team-03.png" class="position-absolute  course-ava" alt="">
+                <img src="images/course-03.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Responsive Web Design</h5>
+                  <p class="card-text fs-14 c-grey position-relative pb-2">Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints</p>
+                  <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                  <div class="d-flex justify-content-between mt-2 c-grey">
+                    <span class="c-grey fs-13">
+                        <i class="fa-regular fa-user"></i>
+                        650
+                    </span>
+                    <span class="c-grey fs-13"> 
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        90
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="card position-relative">
+                  <img src="images/team-04.png" class="position-absolute  course-ava" alt="">
+                  <img src="images/course-04.jpg" class="card-img-top" alt="...">
+                  <div class="card-body">
+                    <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Mastering Python</h5>
+                    <p class="card-text fs-14 c-grey position-relative pb-2">Mastering Python To Prepare For Data Science And AI And Automating Things in Your Life</p>
+                    <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                    <div class="d-flex justify-content-between mt-2 c-grey">
+                      <span class="c-grey fs-13">
+                          <i class="fa-regular fa-user"></i>
+                          2555
+                      </span>
+                      <span class="c-grey fs-13"> 
+                          <i class="fa-solid fa-dollar-sign"></i>
+                          145
+                      </span>
+                    </div>
+                  </div>
+              </div>
+              <div class="card position-relative">
+                <img src="images/team-05.png" class="position-absolute  course-ava" alt="">
+                <img src="images/course-05.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold py-2" style="font-size: 18px;">PHP Examples</h5>
+                  <p class="card-text fs-14 c-grey position-relative pb-2">PHP Tutorials And Examples And Practice On Web Application And Connecting With Databases</p>
+                  <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                  <div class="d-flex justify-content-between mt-2 c-grey">
+                    <span class="c-grey fs-13">
+                        <i class="fa-regular fa-user"></i>
+                        165
+                    </span>
+                    <span class="c-grey fs-13"> 
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        120
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="card position-relative">
+                <img src="images/team-01.png" class="position-absolute  course-ava" alt="">
+                <img src="images/course-01.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Mastering Web Design</h5>
+                  <p class="card-text fs-14 c-grey position-relative pb-2">Master The Art Of Web Designing And Mocking, Prototyping And Creating Web Design Architecture</p>
+                  <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                  <div class="d-flex justify-content-between mt-2 c-grey">
+                    <span class="c-grey fs-13">
+                        <i class="fa-regular fa-user"></i>
+                        950
+                    </span>
+                    <span class="c-grey fs-13"> 
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        160
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="card position-relative">
+              <img src="images/team-02.png" class="position-absolute  course-ava" alt="">
+              <img src="images/course-02.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Data Structure And Algorithms</h5>
+                <p class="card-text fs-14 c-grey position-relative pb-2">Master The Art Of Data Strcuture And Famous Algorithms Like Sorting, Dividing And Conquering</p>
+                <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                <div class="d-flex justify-content-between mt-2 c-grey">
+                  <span class="c-grey fs-13">
+                      <i class="fa-regular fa-user"></i>
+                      1500
+                  </span>
+                  <span class="c-grey fs-13"> 
+                      <i class="fa-solid fa-dollar-sign"></i>
+                      188
+                  </span>
+                </div>
+              </div>
+              </div>
+              <div class="card position-relative">
+            <img src="images/team-03.png" class="position-absolute  course-ava" alt="">
+            <img src="images/course-03.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Responsive Web Design</h5>
+              <p class="card-text fs-14 c-grey position-relative pb-2">Mastering Responsive Web Design And Media Queries And Know Everything About Breakpoints</p>
+              <a href="#" class="btn btn-primary fs-14">Course Info</a>
+              <div class="d-flex justify-content-between mt-2 c-grey">
+                <span class="c-grey fs-13">
+                    <i class="fa-regular fa-user"></i>
+                    650
+                </span>
+                <span class="c-grey fs-13"> 
+                    <i class="fa-solid fa-dollar-sign"></i>
+                    90
+                </span>
+              </div>
+            </div>
+              </div>
+              <div class="card position-relative">
+                <img src="images/team-04.png" class="position-absolute  course-ava" alt="">
+                <img src="images/course-04.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold py-2" style="font-size: 18px;">Mastering Python</h5>
+                  <p class="card-text fs-14 c-grey position-relative pb-2">Mastering Python To Prepare For Data Science And AI And Automating Things in Your Life</p>
+                  <a href="#" class="btn btn-primary fs-14">Course Info</a>
+                  <div class="d-flex justify-content-between mt-2 c-grey">
+                    <span class="c-grey fs-13">
+                        <i class="fa-regular fa-user"></i>
+                        2555
+                    </span>
+                    <span class="c-grey fs-13"> 
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        145
+                    </span>
+                  </div>
+                </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Script Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+</body>
+</html>

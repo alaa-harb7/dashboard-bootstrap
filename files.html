@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Files</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar bg-white position-relative shadow p-4">
+            <h3 class="mb-5 mt-0 position-relative text-center fw-bold fs-5">EbnHarb</h3>
+            <ul class="list-style-none p-0">
+                <li>
+                    <a href="index.html" class=" d-flex text-black align-items-center text-decoration-none rounded ">
+                        <i class="fa-regular fa-chart-bar fa-fw"></i>
+                        <span class="d-none d-md-block d-sm-none ">Dashboard</span>
+                    </a>
+                </li>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="settings.html"
+              >
+                <i class="fa-solid fa-gear fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Settings</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="profile.html"
+              >
+                <i class="fa-regular fa-user fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Profile</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="projects.html"
+              >
+                <i class="fa-solid fa-diagram-project fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Projects</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center  text-decoration-none rounded"
+                href="courses.html"
+              >
+                <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Courses</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class=" d-flex text-black align-items-center text-decoration-none rounded"
+                href="friends.html"
+              >
+                <i class="fa-regular fa-circle-user fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Friends</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="active d-flex text-black align-items-center text-decoration-none rounded"
+                href="files.html"
+              >
+                <i class="fa-regular fa-file fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Files</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="d-flex text-black align-items-center text-decoration-none rounded"
+                href="plans.html"
+              >
+                <i class="fa-regular fa-credit-card fa-fw"></i>
+                <span class="d-none d-md-block d-sm-none">Plans</span>
+              </a>
+            </li>
+            </ul>
+        </div>
+        <div class="content overflow-hidden w-100">
+            <!-- Start Head -->
+             <div class="head bg-white p-3 d-flex align-items-center justify-content-between">
+                <div class="search position-relative">
+                    <input class="p-2 rounded-3" type="search" placeholder="Type A Keyword" />
+                </div>
+                <div class="icons d-flex align-items-center justify-content-end cursor-pointer">
+                    <span class="notification position-relative c-pointer">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+                            <span class="visually-hidden">New alerts</span>
+                        </span>
+                    </span>
+                    <img src="images/avatar.png" class="cursor-pointer" alt="">
+                </div>
+             </div>
+            <!-- End Head -->
+            <h1 class="position-relative">Files</h1>
+            <div class="files-page d-flex m-3 gap-20">
+                <div class="files-stats bg-white p-3 rounded">
+                    <h2 class="m-0 mb-3 text-center text-sm-start">Files Statistics</h2>
+                    <div class="d-flex align-items-center fs-13 mb-3 rounded border border-light-subtle p-2">
+                        <i class="fa-regular fa-file-pdf fa-lg blue d-flex align-items-center justify-content-center c-blue icon"></i>
+                        <div class="info flex-grow-1">
+                            <p class="m-0">PDF Files</p>
+                            <span class="mt-1 text-black-50">130</span>
+                        </div>
+                        <span class="text-black-50 fs-14">6.5GB</span>
+                    </div>
+                    <div class="d-flex align-items-center fs-13 mb-3 rounded border border-light-subtle p-2">
+                        <i class="fa-regular fa-images fa-lg green d-flex align-items-center justify-content-center c-green icon"></i>
+                        <div class="info flex-grow-1">
+                            <p class="m-0">Images</p>
+                            <span class="mt-1 text-black-50">115 File</span>
+                        </div>
+                        <span class="text-black-50 fs-14">3.5GB</span>
+                    </div>
+                    <div class="d-flex align-items-center fs-13 mb-3 rounded border border-light-subtle p-2">
+                        <i class="fa-regular fa-file-word fa-lg red d-flex align-items-center justify-content-center c-red icon"></i>
+                        <div class="info flex-grow-1">
+                            <p class="m-0">Word Files</p>
+                            <span class="mt-1 text-black-50">110 Files</span>
+                        </div>
+                        <span class="text-black-50 fs-14">3.2GB</span>
+                    </div>
+                    <div class="d-flex align-items-center fs-13 mb-3 rounded border border-light-subtle p-2">
+                        <i class="fa-solid fa-file-csv fa-lg orange d-flex align-items-center justify-content-center c-orange icon"></i>
+                        <div class="info flex-grow-1">
+                            <p class="m-0">CSV Files</p>
+                            <span class="mt-1 text-black-50">93 Files</span>
+                        </div>
+                        <span class="text-black-50 fs-14">2.4GB</span>
+                    </div>
+
+                    <div class="upload btn position-relative ms-auto">
+                        <i class="fa-solid fa-angles-up me-2 fs-14"></i>
+                        Upload
+                    </div>
+                </div>
+                <div class="files-content d-grid gap-20">
+                    <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                            <img src="images/pdf.svg" class="my-3" alt="">
+                        </div>
+                        <div class="text-center mb-3 fs-14 ">my-file.pdf</div>
+                        <p class="c-grey fs-13">Alaa</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                            <span>20/06/2020</span>
+                            <span>5.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                            <img src="images/avi.svg" class="my-3" alt="">
+                        </div>
+                        <div class="text-center mb-3 ">my-file.avi</div>
+                        <p class="c-grey fs-13">Admin</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                            <span>20/06/2024</span>
+                            <span>10.5MB</span>
+                        </div>
+                    </div>
+                    <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/eps.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.eps</div>
+                        <p class="c-grey fs-13">Uploader</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.7MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/psd.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.psd</div>
+                        <p class="c-grey fs-13">Osama</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>15.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/dll.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.dll</div>
+                        <p class="c-grey fs-13">Coder</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.2MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/png.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.png</div>
+                        <p class="c-grey fs-13">Designer</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>1.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/dll.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.dll</div>
+                        <p class="c-grey fs-13">Coder</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.2MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/png.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.png</div>
+                        <p class="c-grey fs-13">Designer</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>1.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/psd.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.psd</div>
+                        <p class="c-grey fs-13">Osama</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>15.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/pdf.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>5.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/avi.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.avi</div>
+                        <p class="c-grey fs-13">Admin</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>12.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/eps.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.eps</div>
+                        <p class="c-grey fs-13">Uploader</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.7MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/pdf.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>5.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/avi.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.avi</div>
+                        <p class="c-grey fs-13">Admin</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>12.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/eps.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.eps</div>
+                        <p class="c-grey fs-13">Uploader</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.7MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/psd.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.psd</div>
+                        <p class="c-grey fs-13">Osama</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>15.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/dll.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.dll</div>
+                        <p class="c-grey fs-13">Coder</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.2MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/png.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.png</div>
+                        <p class="c-grey fs-13">Designer</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>1.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/dll.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.dll</div>
+                        <p class="c-grey fs-13">Coder</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.2MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/png.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.png</div>
+                        <p class="c-grey fs-13">Designer</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>1.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/psd.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.psd</div>
+                        <p class="c-grey fs-13">Osama</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>15.1MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/pdf.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.pdf</div>
+                        <p class="c-grey fs-13">Elzero</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>5.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/avi.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.avi</div>
+                        <p class="c-grey fs-13">Admin</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>12.5MB</span>
+                        </div>
+                      </div>
+                      <div class="file p-2 bg-white rounded">
+                        <i class="fa-solid fa-download c-grey position-absolute"></i>
+                        <div class="icon text-center">
+                          <img class="my-3" src="images/eps.svg" alt="" />
+                        </div>
+                        <div class="text-center mb-3 fs-14">my-file.eps</div>
+                        <p class="c-grey fs-13">Uploader</p>
+                        <div class="info d-flex align-items-center justify-content-between c-grey pt-2 fs-13 border-top border-light-subtle">
+                          <span>16/5/2021</span>
+                          <span>2.7MB</span>
+                        </div>
+                      </div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Script Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+</body>
+</html>
